@@ -1,0 +1,9 @@
+@import "theme.css";
+:root { --ink: #263745; --paper: #f2e9dc; }
+body { margin: 0; color: var(--ink); background: var(--paper); font: 16px/1.5 Georgia, serif; }
+[data-layout="portfolio"] { max-width: 920px; margin: auto; padding: 32px; }
+h1 { font-size: 3rem; font-weight: 700; margin: 0; }
+header { border-bottom: 2px solid currentColor; }
+.badge { color: #875438; }
+picture img { width: 120px; height: 60px; }
+@media (max-width: 700px) { [data-layout="portfolio"] { padding: 12px; } h1 { font-size: 2rem; } }
